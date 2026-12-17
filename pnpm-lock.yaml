@@ -391,7 +391,7 @@ importers:
         version: 5.61.0
       svelte-check:
         specifier: ^4.7.6
-        version: 4.8.0(picomatch@4.0.7)(svelte@5.61.0)(typescript@6.0.3)
+        version: 4.8.1(picomatch@4.0.7)(svelte@5.61.0)(typescript@6.0.3)
       sveltekit-adapter-chrome-extension:
         specifier: ^2.0.1
         version: 2.0.1(@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.0)(vite@8.4.3(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.61.0)(typescript@6.0.3)(vite@8.4.3(@types/node@26.6.12)(yaml@2.9.0))))
@@ -1983,8 +1983,8 @@ packages:
   string_decoder@1.3.0:
     resolution: {integrity: sha512-hkRX8U1WjJFd8LsDJ2yQ/wWWxaopEsABU1XfkM8A+j0+85JAGppt16cr1Whg6KIbb4okU6Mql6BOj+uup/wKeA==}
 
-  svelte-check@4.8.0:
-    resolution: {integrity: sha512-ODLTE5asl7FuWP3C6pKnsYCaf+oGia/aMTVTFFH4prVHU+CKjKTNekdailb4ct8GWjMJJmacVEmyp7G59NaHdg==}
+  svelte-check@4.8.1:
+    resolution: {integrity: sha512-+EYF9/vsTxIbJypB+1mFz1BU7hCPWphsk+Nl9Ox/x98I6lHvwIdeK6D0mNCUXl2U42BKIpycqvgLWVaMS7zOOg==}
     engines: {node: '>= 18.0.0'}
     hasBin: true
     peerDependencies:
@@ -3513,7 +3513,7 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  svelte-check@4.8.0(picomatch@4.0.7)(svelte@5.61.0)(typescript@6.0.3):
+  svelte-check@4.8.1(picomatch@4.0.7)(svelte@5.61.0)(typescript@6.0.3):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@sveltejs/load-config': 0.2.4
