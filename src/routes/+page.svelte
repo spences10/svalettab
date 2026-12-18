@@ -238,20 +238,26 @@
 				A Svelte recreation of <a
 					href="https://palettab.com"
 					target="_blank"
-					rel="noopener noreferrer">Palettab</a
+					rel="noopener noreferrer"
 				>
+					Palettab
+				</a>
 				by
 				<a
 					href="https://twitter.com/twholman"
 					target="_blank"
-					rel="noopener noreferrer">Tim</a
+					rel="noopener noreferrer"
 				>
+					Tim
+				</a>
 				&
 				<a
 					href="https://twitter.com/claudioguglieri"
 					target="_blank"
-					rel="noopener noreferrer">Claudio</a
+					rel="noopener noreferrer"
 				>
+					Claudio
+				</a>
 			</div>
 			<a
 				href="https://github.com/spences10/svalettab"
