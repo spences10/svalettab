@@ -284,8 +284,7 @@
 <!-- Refresh button -->
 {#if show_refresh}
 	<button
-		class="refresh-btn"
-		class:spinning={refreshing}
+		class={['refresh-btn', { spinning: refreshing }]}
 		onclick={refresh}
 		aria-label="Generate new palette (press Space or R)"
 		title="Generate new palette (Space or R)"
@@ -403,8 +402,7 @@
 <!-- Loader toggle -->
 {#if show_refresh}
 	<button
-		class="loader-toggle"
-		class:enabled={loader_store.enabled}
+		class={['loader-toggle', { enabled: loader_store.enabled }]}
 		onclick={() => loader_store.toggle()}
 		aria-label="Toggle loading animation (currently {loader_store.enabled
 			? 'on'
