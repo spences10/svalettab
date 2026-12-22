@@ -72,9 +72,10 @@
 		<div class="hex-overlay">
 			<span class="hex-value">{formatted_color}</span>
 			<span
-				class="wcag-badge"
-				class:aaa={wcag_rating === 'AAA'}
-				class:aa={wcag_rating === 'AA'}
+				class={[
+					'wcag-badge',
+					{ aaa: wcag_rating === 'AAA', aa: wcag_rating === 'AA' },
+				]}
 			>
 				{wcag_rating}
 			</span>
@@ -128,13 +129,11 @@
 {/snippet}
 
 <div
-	class="card-container"
-	class:revealed
+	class={['card-container', { revealed }]}
 	style="transition-delay: {stagger_delay}ms;"
 >
 	<div
-		class="card-flipper"
-		class:flipped
+		class={['card-flipper', { flipped }]}
 		style="transition-delay: {stagger_delay}ms;"
 	>
 		<!-- Front Face -->
