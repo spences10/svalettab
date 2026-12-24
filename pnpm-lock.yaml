@@ -361,16 +361,16 @@ importers:
         version: 1.66.1
       '@sveltejs/adapter-static':
         specifier: 4.0.2
-        version: 4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))
+        version: 4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))
       '@sveltejs/kit':
         specifier: 3.5.3
-        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
+        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
       '@sveltejs/ts-content-mapper':
         specifier: ^0.2.1
         version: 0.2.1(svelte@5.63.0)(typescript@7.1.2)
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.0
-        version: 7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
+        version: 7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
       '@types/archiver':
         specifier: ^8.0.0
         version: 8.0.0
@@ -397,7 +397,7 @@ importers:
         version: 4.8.1(picomatch@4.0.7)(svelte@5.63.0)(typescript@7.1.2)
       sveltekit-adapter-chrome-extension:
         specifier: ^2.0.1
-        version: 2.0.1(@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))))
+        version: 2.0.1(@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))))
       typescript:
         specifier: ^7.1.2
         version: 7.1.2
@@ -1106,8 +1106,8 @@ packages:
   '@sveltejs/ts-content-mapper@0.2.1':
     resolution: {integrity: sha512-kWBSZmyVkFMr4/ScukEml7o5BjZ0LzM16kUpoEpV3jGDXw6SBHNkG//A2pha5s7HIpK+1wM1VQAKwIXiQi+fTA==}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3':
-    resolution: {integrity: sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==}
+  '@sveltejs/vite-plugin-svelte@7.4.0':
+    resolution: {integrity: sha512-axdrLTE4UTT2j7DNJpinwn/ltwKsnwCd+16Bpk1QDrECqbnijL9PBxe4yBduXldJ8PmToGsp1lne+7gFMI+O8g==}
     engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       svelte: ^5.46.4
@@ -2823,16 +2823,16 @@ snapshots:
     dependencies:
       acorn: 8.18.0
 
-  '@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))':
+  '@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))':
     dependencies:
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
+      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
 
-  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))':
+  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
+      '@sveltejs/vite-plugin-svelte': 7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))
       cookie: 2.0.1
       devalue: 6.0.4
       esm-env: 1.2.2
@@ -2855,7 +2855,7 @@ snapshots:
       - svelte
       - typescript
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))':
+  '@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0))':
     dependencies:
       obug: 3.0.0
       svelte: 5.63.0
@@ -3759,9 +3759,9 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript-eslint/types'
 
-  sveltekit-adapter-chrome-extension@2.0.1(@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))):
+  sveltekit-adapter-chrome-extension@2.0.1(@sveltejs/adapter-static@4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))):
     dependencies:
-      '@sveltejs/adapter-static': 4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))
+      '@sveltejs/adapter-static': 4.0.2(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.0)))
       cheerio: 1.2.0
       tiny-glob: 0.2.9
 
