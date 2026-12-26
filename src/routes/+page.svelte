@@ -235,7 +235,8 @@
 				Svale<span>ttab</span>
 			</a>
 			<div class="about">
-				A Svelte recreation of <a
+				A Svelte recreation of
+				<a
 					href="https://palettab.com"
 					target="_blank"
 					rel="noopener noreferrer"
@@ -384,7 +385,8 @@
 		class="format-select"
 		value={format_store.current}
 		onchange={(e) =>
-			format_store.set(e.currentTarget.value as ColorFormat)}
+			format_store.set(e.currentTarget.value as ColorFormat)
+		}
 		aria-label="Color format"
 		in:scale={{
 			duration: 300,
@@ -417,7 +419,8 @@
 	>
 		<div class="loader-icon">
 			{#each Array.from({ length: 9 }, (_, i) => i) as i (i)}
-				<span style="background-color: {palette.colors[i % 5]};"
+				<span
+					style="background-color: {palette.colors[i % 5]};"
 				></span>
 			{/each}
 		</div>
