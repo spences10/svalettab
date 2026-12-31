@@ -214,7 +214,7 @@ importers:
         version: 6.0.0
       '@fontsource-variable/bricolage-grotesque':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@fontsource-variable/brygada-1918':
         specifier: ^6.0.0
         version: 6.0.1
@@ -238,7 +238,7 @@ importers:
         version: 6.0.1
       '@fontsource-variable/dm-sans':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@fontsource-variable/dynapuff':
         specifier: ^6.0.0
         version: 6.0.0
@@ -259,10 +259,10 @@ importers:
         version: 6.0.0
       '@fontsource-variable/foldit':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@fontsource-variable/fraunces':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@fontsource-variable/fredoka':
         specifier: ^6.0.0
         version: 6.0.0
@@ -319,7 +319,7 @@ importers:
         version: 6.0.1
       '@fontsource-variable/literata':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@fontsource-variable/lora':
         specifier: ^6.0.0
         version: 6.0.1
@@ -517,6 +517,7 @@ packages:
 
   '@fontsource-variable/big-shoulders-display@6.0.1':
     resolution: {integrity: sha512-bLl6i+MDr3tVVe4Cs3faaGfFgNkXfFNZ8FPyC7h6+cUbFOOHjE2sxYo2y5bFBB6oRhhSaPTxRavCihUCQzyO0w==}
+    deprecated: This family will no longer receive updates. Use @fontsource-variable/big-shoulders instead. https://fontsource.org/fonts/big-shoulders-display
 
   '@fontsource-variable/bitter@6.0.1':
     resolution: {integrity: sha512-I/gXj33rOJA1+1X65M4HR3EP+fj+rOolkZ2HAkgxc+HcMhrgyiC8h5weooEFHZ8KIvmewj2/7lqCROU6MsGCkg==}
@@ -524,8 +525,8 @@ packages:
   '@fontsource-variable/bodoni-moda@6.0.0':
     resolution: {integrity: sha512-GZzd3eTezwHWBPZ5xxlEkTIi/hZF3cyViyf0L3xvhLcBWg6PzLu30gtuUPUMMOIR2hxuMIB0BMUBcNyn5ZeMMw==}
 
-  '@fontsource-variable/bricolage-grotesque@6.0.1':
-    resolution: {integrity: sha512-329Nr6FZzTYvsL07LhjmZIGAgT+ep3sDwHl1OAIyYPZ8HN7SAWDSIJili++NNrrNRYxFGKhnTHHq5lbvlOvYRA==}
+  '@fontsource-variable/bricolage-grotesque@6.0.2':
+    resolution: {integrity: sha512-anH/jB2zlIkEzkBE07wU9T3EwfdQudh3GYjXM2DByU2auQXc/zYytE9rl4rl8hiA/tp060EgmiDY1SodbKJQDg==}
 
   '@fontsource-variable/brygada-1918@6.0.1':
     resolution: {integrity: sha512-OQfRiGf16F+Vc7vSEM1lABz8Awm4kkIGmp7EbuM5JWZ7W9pEhbFN3v0krapUCML1kXTZtgc//IVB7rzsWhwtVw==}
@@ -548,8 +549,8 @@ packages:
   '@fontsource-variable/darker-grotesque@6.0.1':
     resolution: {integrity: sha512-tDRlaQzBG0TBCw7i/6jdku2RQ/J33WV634uBl44LtmBthuWfgiHWb0N1D+/wSRWPO7LuKh2KoLWD/QUZoZaaCg==}
 
-  '@fontsource-variable/dm-sans@6.0.0':
-    resolution: {integrity: sha512-4sap7Cq1XKLu7z6Gf2C8+S6uuaUt8m9OJ2uC64agNtA6TVzDkqziPjj2I4A703RBj2Rj/7H7n45ToDKcV5EbFA==}
+  '@fontsource-variable/dm-sans@6.0.1':
+    resolution: {integrity: sha512-NXYgAz6Vo5EysD6x3RMBwYd8tjtoy5ZYGzZmwVUaeZibDHbkgduquIQnaba653dzoCbQdXCURIGOHoBZUCpMDA==}
 
   '@fontsource-variable/dynapuff@6.0.0':
     resolution: {integrity: sha512-D3nFA3q0xP9PKoCQVfvatYL9L93ESaTysY3/NQZVD5woFhOCipDjg1Na57hNjgiWJZv07GSoNIHZ+ufCBwngtw==}
@@ -569,11 +570,11 @@ packages:
   '@fontsource-variable/fira-code@6.0.0':
     resolution: {integrity: sha512-6yS7zdMQs6fr6b9WijMYj0nm2c0T9diKzkVU+7L2xfdfcqHp31IE2tnjU2Tqu1fK84WUYFs9xDQ/tTWH//tKsA==}
 
-  '@fontsource-variable/foldit@6.0.1':
-    resolution: {integrity: sha512-kaOUByJ5NEHDFeWYEr2I3TYMMS67M7auwAR2YfiKhAA58DfmPMTW/RdUUlLnDrxlv9XGfIz/YphKBJbRCYIqsQ==}
+  '@fontsource-variable/foldit@6.0.2':
+    resolution: {integrity: sha512-GyJYVOoXR1GWgAKFKRMCEzEFgJzPqyuyhVQRUqpoOiEjNe18YXFRtUvkyt6n11YTsscwriYW3y4ReKGdnw66ZA==}
 
-  '@fontsource-variable/fraunces@6.0.1':
-    resolution: {integrity: sha512-pJIQNJ5Wkg0HlNkhGlqeSHkOKeHlJPhYE9kDREBEk2+WXuKY4npe7rAE4WpollFdsx25KcuEdba3Fi+r8TCZVw==}
+  '@fontsource-variable/fraunces@6.0.2':
+    resolution: {integrity: sha512-XPrCYBSld7FrpOBTETVF52TcdmHpbs0b69ICQTBhzjuGeNMEVECN1BKXeilAOpjdsMXPYdIxzzFq9/4ohxyI4w==}
 
   '@fontsource-variable/fredoka@6.0.0':
     resolution: {integrity: sha512-QZaWCyfSs/bl+kb+txg5sSknBKN5kvmN/HOI4qBuzEBt+dLiaZa8pcNzpk6UB1KMCADozGAEHWBFidGniuFmIA==}
@@ -629,8 +630,8 @@ packages:
   '@fontsource-variable/libre-bodoni@6.0.1':
     resolution: {integrity: sha512-Iul/8oa5tRVJ6JGnGTaPZ/ay7JzRkGbnfJ9NyZvKJYLgMYkRTN07xtGkYrSVU7IuqHDv1WLbsHqah3EQUzh29g==}
 
-  '@fontsource-variable/literata@6.0.1':
-    resolution: {integrity: sha512-o0hn2H+rGdjZA6ynW99fGfvxlP3BxlXoQUy0xIVgCkSHPNSuU/jN+h67er5eYgQTI9Vxc6mB6UCvKt4C4/8+fA==}
+  '@fontsource-variable/literata@6.0.2':
+    resolution: {integrity: sha512-rKauGgAFYiDh+6QVd1tsgCCiWJJWBtUpB60Etuh+CkHChJeHwmCxSjZV+pfXD8OjS6qz7B1nI+EvyNYc5OeOOQ==}
 
   '@fontsource-variable/lora@6.0.1':
     resolution: {integrity: sha512-1fPtwynkNqGzY6aM5zlGQxA+akDED07+AdyQw49XWrSuk9Zt13AcLop6Y1PovZaygMz8p69xfboiveoglqFsvQ==}
@@ -2505,7 +2506,7 @@ snapshots:
 
   '@fontsource-variable/bodoni-moda@6.0.0': {}
 
-  '@fontsource-variable/bricolage-grotesque@6.0.1': {}
+  '@fontsource-variable/bricolage-grotesque@6.0.2': {}
 
   '@fontsource-variable/brygada-1918@6.0.1': {}
 
@@ -2521,7 +2522,7 @@ snapshots:
 
   '@fontsource-variable/darker-grotesque@6.0.1': {}
 
-  '@fontsource-variable/dm-sans@6.0.0': {}
+  '@fontsource-variable/dm-sans@6.0.1': {}
 
   '@fontsource-variable/dynapuff@6.0.0': {}
 
@@ -2535,9 +2536,9 @@ snapshots:
 
   '@fontsource-variable/fira-code@6.0.0': {}
 
-  '@fontsource-variable/foldit@6.0.1': {}
+  '@fontsource-variable/foldit@6.0.2': {}
 
-  '@fontsource-variable/fraunces@6.0.1': {}
+  '@fontsource-variable/fraunces@6.0.2': {}
 
   '@fontsource-variable/fredoka@6.0.0': {}
 
@@ -2575,7 +2576,7 @@ snapshots:
 
   '@fontsource-variable/libre-bodoni@6.0.1': {}
 
-  '@fontsource-variable/literata@6.0.1': {}
+  '@fontsource-variable/literata@6.0.2': {}
 
   '@fontsource-variable/lora@6.0.1': {}
 
